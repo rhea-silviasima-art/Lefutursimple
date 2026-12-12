@@ -1,0 +1,6 @@
+{
+  "name": "Le Futur Simple – Fișă Interactivă (Clasa a VIII-a L2)",
+  "description": "Fișă interactivă de limba franceză pentru clasa a VIII-a (L2, unitatea Des ados engagés) cu Mod CES, sprijin vizual colorat, verificare automată, auto-reflecție și export PDF A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
